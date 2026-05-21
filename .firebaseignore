@@ -1,6 +1,5 @@
 .backup_20250912/
 requirements.txt
-apps/smartmouse/mouse-websocket.exe
-apps/smartmouse/smartmouse.apk
-apps/thehooch/the-hooch-universal-v1.apk
+**/*.exe
+**/*.apk
 img/background.mp4
