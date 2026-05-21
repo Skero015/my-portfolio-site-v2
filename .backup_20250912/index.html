@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamo Seima | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="index-page">
+    <header class="header">
+        <div class="container">
+            <div class="logo">Kamo Seima</div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="glowing-text">Software Engineer</h1>
+                <p>Building jaw-dropping digital experiences that help businesses grow</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/Skero015" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/kamogelo-seima" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com/itskamo_s" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-container">
+                    <img src="img/me3.jpg" alt="Kamo Seima">
+                    <div class="img-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Who I am & what I do</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hi, I'm Kamo — a product‑minded software engineer who crafts clean, high‑impact digital experiences. I blend sharp UX instincts with solid engineering to ship fast, reliable products that feel effortless to use.</p>
+                    <p>Curiosity drives me: I turn complex problems into simple, elegant solutions across web and mobile. From idea to launch, I partner closely with teams to build solutions that move the needle for users and businesses.</p>
+                    <a href="Kamogelo_S_resume.pdf" class="btn btn-outline resume-link">View Resume</a>
+                </div>
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">Proffesional Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Projects</h2>
+                <p>Some of my recent work</p>
+            </div>
+            <div class="project-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">UI/UX</button>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="mobile">
+                    <div class="project-img">
+                        <img src="img/delivery.jpg" alt="Project 1">
+                    </div>
+                    <div class="project-info">
+                        <h3>The Hooch Delivey.</h3>
+                        <p>An on-demand beverage delivery platform with payment services intergrated.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Node.js</span>
+                            <span>Firebase</span>
+                            <span>GCP</span>
+                            <span>REST</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="apps/thehooch/hooch.html" class="btn btn-sm">View Project</a>
+                            <a href="#" class="btn btn-sm btn-outline case-study-btn" data-case="hooch">Case Study</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card camreq-card" data-category="web">
+                    <div class="project-img">
+                        <img src="apps/camreq/assets/images/Camreq.png" alt="Camreq Logo">
+                    </div>
+                    <div class="project-info">
+                        <h3>Camreq</h3>
+                        <p>Photography services platform with a unified client for customers and photographers, an admin app, and secure user storage.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                            <span>Firestore</span>
+                            <span>Cloud Functions</span>
+                            <span>Cloud Storage</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="apps/camreq/camreq.html" class="btn btn-sm">View Project</a>
+                            <a href="#" class="btn btn-sm btn-outline case-study-btn" data-case="camreq">Case Study</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card" data-category="mobile">
+                    <div class="project-img">
+                        <img src="img/smartmouse.png" alt="Project 3">
+                    </div>
+                    <div class="project-info">
+                        <h3>SmartMouse</h3>
+                        <p>A mobile remote controller for computers that uses Websockets to establish connection between devices.</p>
+                        <div class="project-tech">                       
+                            <span>Electron</span>
+                            <span>Websockets</span>
+                            <span>Node.js</span>
+                            <span>REST API</span>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="apps/smartmouse/smartmouse.html" class="btn btn-sm">View Project</a>
+                            <a href="https://github.com/Skero015/smartmouse" target="_blank" class="btn btn-sm btn-outline">Code <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="img/nakong-logo.png" alt="Project 4">
+                    </div>
+                    <div class="project-info">
+                        <h3>Nakong IT Solutions</h3>
+                        <p>A bussiness web app for Nakong IT Solutions, with integrated shop and admin dashboard to handle orders.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>EmailJS</span>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://nakongsolutions.co.za" target="_blank" class="btn btn-sm">View Project</a>
+                            <a href="#" class="btn btn-sm btn-outline case-study-btn" data-case="nakong">Case Study</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="apps/apps.html" class="btn btn-primary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Modal (Reusable) -->
+    <div class="modal" id="caseStudyModal" aria-hidden="true">
+        <div class="modal-overlay" id="caseStudyOverlay"></div>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="caseStudyTitle">
+            <button class="modal-close" id="caseStudyClose" aria-label="Close">&times;</button>
+            <div class="modal-header">
+                <h3 id="caseStudyTitle">Case Study</h3>
+            </div>
+            <div class="modal-body" id="caseStudyBody">
+                <!-- injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Modal -->
+    <div class="modal" id="resumeModal" aria-hidden="true">
+        <div class="modal-overlay" id="resumeOverlay"></div>
+        <div class="modal-content modal-content--xl" role="dialog" aria-modal="true" aria-labelledby="resumeTitle">
+            <button class="modal-close" id="resumeClose" aria-label="Close">&times;</button>
+            <div class="modal-header" style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+                <h3 id="resumeTitle">Resume</h3>
+                <a id="resumeDownload" class="btn btn-sm" href="Kamogelo_S_resume.pdf" download>Download</a>
+            </div>
+            <div class="modal-body" id="resumeBody">
+                <iframe id="resumeFrame" src="" title="Resume" style="width: 100%; height: 75vh; border: 0;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Skills</h2>
+                <p>Technologies I work with</p>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="devicon-typescript-plain colored"></i>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-angular"></i>
+                            <span>Angular</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-vuejs"></i>
+                            <span>Vue.js</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-microsoft"></i>
+                            <span>C# .NET</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <span>GraphQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Mobile</h3>
+                    <div class="skill-items" style="justify-content: center;">
+                        <div class="skill-item">
+                            <i class="devicon-flutter-plain colored"></i>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Kotlin Multiplatform</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-android"></i>
+                            <span>Android</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-apple"></i>
+                            <span>Swift</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Database</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>Oracle SQL Server</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MS SQL Server</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Tools & Others</h3>
+                    <div class="skill-items" style="justify-content: center;">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-cogs"></i>
+                            <span>CI/CD</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-microsoft"></i>
+                            <span>Azure Cloud</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2>Experience</h2>
+                <p>My professional journey</p>
+            </div>
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Software Developer Engineer I</h3>
+                        <p class="company">CSG International</p>
+                        <p>Designed and implemented responsive user interfaces for various client projects, ensuring cross-browser compatibility and accessibility.</p>
+                        <div class="tags">
+                            <span>Perl</span>
+                            <span>Python</span>
+                            <span>Git</span>
+                            <span>XML</span>
+                            <span>C# .NET</span>
+                            <span>Docker</span>
+                            <span>CI/CD</span>
+                            <span>Agile</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020 - 2021</div>
+                    <div class="timeline-content">
+                        <h3>Mobile Developer</h3>
+                        <p class="company">The Hooch Delivery.</p>
+                        <p>Led the development of the on-demand delivery platform. Launched September 2020 on Google PLay Store, Apple App Store and Huawei AppConnect.</p>
+                        <div class="tags">
+                            <span>Flutter</span>
+                            <span>Flavours</span>
+                            <span>Clean Arhitecure</span>
+                            <span>MVVM</span>
+                            <span>Node.js</span>
+                            <span>Firebase</span>
+                            <span>GCP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Experience 3 -->
+                <!--<div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021 - 2023</div>
+                    <div class="timeline-content">
+                        <h3>Freelance Mobile Developer</h3>
+                        <p class="company">Camreq.</p>
+                        <p>Built interactive websites and e-commerce platforms for small to medium businesses, increasing their online sales by 25% on average.</p>
+                        <div class="tags">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header">
+                <h2>Certifications</h2>
+                <p>My professional certifications</p>
+            </div>
+            <div class="certifications-grid">
+                <div class="certification-card">
+                    <div class="certification-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="certification-content">
+                        <div class="certification-badge">
+                            <span>2022</span>
+                        </div>
+                        <h3>Google Data Analytics</h3>
+                        <p>Professional certification in data analysis and visualization. Covers statistical methods, data cleaning, and visualization techniques.</p>
+                        <div class="certification-footer">
+                            <a href="https://www.credly.com/badges/e938e4fe-06c1-4da8-8a2b-0b9539480bc7?source=linked_in_profile" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-certificate"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-icon">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <div class="certification-content">
+                        <div class="certification-badge">
+                            <span>2025</span>
+                        </div>
+                        <h3>AWS Cloud Practitioner</h3>
+                        <p>Foundational certification in AWS cloud services. Validates knowledge of AWS architecture, security, and core services.</p>
+                        <div class="certification-footer">
+                            <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-certificate"></i> View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Let's work together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>seimakamogelo@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+27 69 121 2223</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Johannesburg, South Africa</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Skero015" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/kamogelo-seima" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com/itskamo_s" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Kamo Seima</h3>
+                    <p>Software Engineer</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-nav">
+                        <a href="#about">About</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://github.com/Skero015" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/kamogelo-seima" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com/itskamo_s" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Kamo Seima. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-analytics-compat.js"></script>
+    
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script type="module" src="js/config.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

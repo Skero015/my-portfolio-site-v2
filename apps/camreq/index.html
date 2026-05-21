@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/apps/camreq/">
+    <title>CamReq Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <img src="assets/images/dark3.jpg" alt="Background" class="hero-bg-image">
+            <div class="hero-gradient-overlay"></div>
+            <div class="hero-particles"></div>
+        </div>
+        
+        <!-- Navigation and Content -->
+        <div class="hero-content">
+            <nav class="hero-nav">
+                <div class="nav-brand">
+                    <img src="assets/images/Camreq.png" alt="CamReq Logo" class="nav-logo">
+                    <span class="brand-text">CamReq</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#about" class="nav-link">About Us</a>
+                    <a href="#contact" class="nav-link">Get In Touch</a>
+                    <button class="btn-primary-nav" onclick="downloadApp()">
+                        <span class="material-icons">download</span>
+                        <span>Download App</span>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Enhanced Main Content -->
+            <div class="hero-main">
+                <div class="hero-text">
+                    <div class="hero-badge animate-fade-up">
+                        <span class="material-icons">camera_alt</span>
+                        <span>Professional Photography Platform</span>
+                    </div>
+                    <h1 class="hero-title animate-fade-up">
+                        The New Industry Standard for
+                        <span class="highlight-gradient">In-Demand Photography</span>
+                        Services
+                    </h1>
+                    <p class="hero-description animate-fade-up">
+                        One of a kind photography services app to connect with high quality photographers in just a few clicks on your mobile phone.
+                    </p>
+                    <div class="hero-actions animate-fade-up">
+                        <button class="btn-primary-hero pulse-on-hover" onclick="downloadApp()">
+                            <span class="material-icons">download</span>
+                            <span>Download CamReq</span>
+                            <div class="btn-shine"></div>
+                        </button>
+                        <button class="btn-secondary-hero" onclick="scrollToNext()">
+                            <span class="material-icons">play_circle</span>
+                            <span>Watch Demo</span>
+                        </button>
+                    </div>
+                    <div class="hero-benefits animate-fade-up">
+                        <div class="benefit-item">
+                            <span class="benefit-icon material-icons">verified</span>
+                            <div class="benefit-content">
+                                <span class="benefit-title">Vetted Professionals</span>
+                                <span class="benefit-desc">Quality-checked photographers you can trust</span>
+                            </div>
+                        </div>
+                        <div class="benefit-divider"></div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon material-icons">schedule</span>
+                            <div class="benefit-content">
+                                <span class="benefit-title">On-demand Booking</span>
+                                <span class="benefit-desc">Flexible scheduling to fit your time</span>
+                            </div>
+                        </div>
+                        <div class="benefit-divider"></div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon material-icons">lock</span>
+                            <div class="benefit-content">
+                                <span class="benefit-title">Privacy First</span>
+                                <span class="benefit-desc">Your memories are safe and secure</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual animate-slide-left">
+                    <div class="hero-image-container">
+                        <div class="hero-image-frame">
+                            <img src="assets/images/photographer.png" alt="Professional Photographer" class="hero-image">
+                            <div class="hero-image-glow"></div>
+                        </div>
+                        <div class="floating-card card-1">
+                            <div class="card-icon"><span class="material-icons">star</span></div>
+                            <div class="card-content">
+                                <div class="card-number">4.9</div>
+                                <div class="card-text">Average Rating</div>
+                            </div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-icon"><span class="material-icons">photo_camera</span></div>
+                            <div class="card-content">
+                                <div class="card-number">24/7</div>
+                                <div class="card-text">Available</div>
+                            </div>
+                        </div>
+                        <div class="floating-card card-3">
+                            <div class="card-icon"><span class="material-icons">schedule</span></div>
+                            <div class="card-content">
+                                <div class="card-number">&lt; 5min</div>
+                                <div class="card-text">Quick Booking</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enhanced Scroll Indicator -->
+            <div class="scroll-indicator" onclick="scrollToNext()">
+                <div class="scroll-text">Scroll to explore</div>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Moments Section -->
+    <section class="moments-section">
+        <div class="moments-container">
+            <div class="moments-content">
+                <div class="moments-left">
+                    <p class="section-label">M O M E N T S</p>
+                    <h2 class="moments-heading">You Live,<br>We Capture,<br>You Cherish.</h2>
+                    <p class="moments-description">Find skilled photographers that work closely with you to turn your creative visions into stunning visual content that truly captures your ideas and aspirations. Capture every moment as you live it. Cherish it for as long as you desire.</p>
+                    
+                    <div class="values-section">
+                        <p class="section-label">O U R   V A L U E S</p>
+                        <div class="values-tags">
+                            <div class="values-row">
+                                <span class="value-tag">Privacy</span>
+                                <span class="value-tag">Photographer transparency</span>
+                                <span class="value-tag">Respect</span>
+                            </div>
+                            <div class="values-row">
+                                <span class="value-tag">Freedom of choice</span>
+                                <span class="value-tag">Value for Content creation</span>
+                            </div>
+                            <div class="values-row">
+                                <span class="value-tag">Re-living your captured moments</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="moments-right">
+                    <img src="assets/images/holding-camera.jpg" alt="Holding Camera" class="moments-image">
+                </div>
+            </div>
+
+            <div class="imagination-content">
+                <div class="imagination-left">
+                    <img src="assets/images/orange-camera.jpg" alt="Orange Camera" class="imagination-image">
+                </div>
+                <div class="imagination-right">
+                    <p class="section-label">I M A G I N A T I O N</p>
+                    <h2 class="imagination-heading">Imagine It,<br>We Image It.</h2>
+                    <p class="imagination-description">We collaborate with you to create stunning visuals. By adapting to your preferred needs and individual style, we can turn your imagination into reality. By fostering expertise and collaboration, photographer's on our platform ensure that each image is tailored to your own creative imagination.</p>
+                    
+                    <div class="services-section">
+                        <p class="services-label">O U R   S E R V I C E S.</p>
+                        <div class="services-list">
+                            <div class="service-item">
+                                <span class="material-icons service-icon">camera_alt</span>
+                                <span class="service-text">Photography</span>
+                                <span class="material-icons service-arrow">arrow_back_ios</span>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="service-item">
+                                <span class="material-icons service-icon">videocam</span>
+                                <span class="service-text">Videography</span>
+                                <span class="material-icons service-arrow">arrow_back_ios</span>
+                            </div>
+                            <div class="divider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Section -->
+    <section class="business-section">
+        <p class="business-label">G E T   D O W N   TO   B U S I N E S S.</p>
+        
+        <div class="business-container">
+            <div class="business-content">
+                <h2 class="business-heading">Find Quality<br>Photographers<br>Or<br><span class="orange-text">Become One.</span></h2>
+                
+                <div class="workflow-steps">
+                    <div class="workflow-item">
+                        <span class="material-icons workflow-icon">assignment</span>
+                        <p class="workflow-text">Sign up</p>
+                    </div>
+                    <img src="assets/images/arrow.png" alt="Arrow" class="workflow-arrow">
+                    <div class="workflow-item">
+                        <span class="material-icons workflow-icon">app_registration</span>
+                        <p class="workflow-text">Get approved</p>
+                    </div>
+                    <img src="assets/images/arrow.png" alt="Arrow" class="workflow-arrow">
+                    <div class="workflow-item">
+                        <span class="material-icons workflow-icon">tag_faces</span>
+                        <p class="workflow-text">Start work</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why CamReq Section -->
+    <section class="why-camreq-section">
+        <div class="why-camreq-container">
+            <p class="why-camreq-label">W H Y   C A M R E Q?</p>
+            
+            <div class="why-camreq-content">
+                <div class="why-camreq-left">
+                    <h2 class="why-camreq-heading">Make Every<br>Camera Shot<br><span class="orange-text">Meaningful.</span></h2>
+                    <div class="section-underline"></div>
+                    <p class="why-camreq-description">We are dedicated to creating a platform that prioritizes your needs. We are committed to ensuring the safety and privacy of your memories, while also fostering a supportive and inclusive community where photographers can thrive.</p>
+                </div>
+                <div class="why-camreq-right">
+                    <div class="why-cards">
+                        <div class="why-card">
+                            <div class="why-icon"><span class="material-icons">privacy_tip</span></div>
+                            <div class="why-copy">
+                                <div class="why-title">Privacy & Security</div>
+                                <div class="why-desc">Secure storage and encryption to protect your memories.</div>
+                            </div>
+                        </div>
+                        <div class="why-card">
+                            <div class="why-icon"><span class="material-icons">receipt_long</span></div>
+                            <div class="why-copy">
+                                <div class="why-title">Transparent Pricing</div>
+                                <div class="why-desc">Clear, upfront pricing and policies. No surprises.</div>
+                            </div>
+                        </div>
+                        <div class="why-card">
+                            <div class="why-icon"><span class="material-icons">diversity_3</span></div>
+                            <div class="why-copy">
+                                <div class="why-title">Respect & Inclusion</div>
+                                <div class="why-desc">A supportive, inclusive community for everyone.</div>
+                            </div>
+                        </div>
+                        <div class="why-card">
+                            <div class="why-icon"><span class="material-icons">tune</span></div>
+                            <div class="why-copy">
+                                <div class="why-title">Freedom of Choice</div>
+                                <div class="why-desc">Choose the photographer and style that suit you best.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <section class="footer-section">
+        <div class="footer-top">
+            <div class="footer-copyright">
+                <p>©2023. All rights reserved.</p>
+            </div>
+            <div class="footer-social">
+                <p class="follow-text">follow us on:</p>
+                <div class="social-icons">
+                    <img src="assets/images/instagram.png" alt="Instagram" class="social-icon" onclick="openSocial('instagram')">
+                    <img src="assets/images/twitter.png" alt="Twitter" class="social-icon" onclick="openSocial('twitter')">
+                    <img src="assets/images/facebook.png" alt="Facebook" class="social-icon" onclick="openSocial('facebook')">
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-main">
+            <h2 class="footer-heading">Join us and explore quality photography on demand.</h2>
+            
+            <div class="app-store-buttons">
+                <img src="assets/images/huawei.png" alt="Huawei AppGallery" class="app-store-btn" onclick="openAppStore('huawei')">
+                <img src="assets/images/apple.png" alt="App Store" class="app-store-btn" onclick="openAppStore('apple')">
+                <img src="assets/images/google.png" alt="Google Play" class="app-store-btn" onclick="openAppStore('google')">
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-cards">
+                <img src="assets/images/cards.png" alt="Payment Cards" class="cards-image">
+            </div>
+            <div class="footer-links">
+                <a href="#" onclick="openTerms()">Terms and conditions</a>
+                <a href="#" onclick="openPrivacy()">Privacy policy</a>
+                <a href="#" onclick="openHelp()">Help</a>
+            </div>
+        </div>
+
+        <div class="footer-credits">
+            <p class="copyright">© Camreq (pty) ltd</p>
+            <p class="designed-by">designed by itskamo.com</p>
+        </div>
+    </section>
+
+    <!-- Informational Modal: Replica Notice -->
+    <div class="replica-modal-container" id="replicaModal" hidden>
+        <div class="replica-modal-backdrop" id="replicaModalBackdrop"></div>
+        <div class="replica-modal" role="dialog" aria-labelledby="replicaModalTitle" aria-modal="true">
+            <button class="replica-modal-close" id="replicaModalClose" aria-label="Close">&times;</button>
+            <div class="replica-modal-header">
+                <h3 id="replicaModalTitle">About this demo</h3>
+            </div>
+            <div class="replica-modal-content">
+                <p>
+                    This website is a replica of the original Flutter web app
+                    (<a href="https://camreq-cb00d.web.app/" target="_blank" rel="noopener">camreq-cb00d.web.app</a>)
+                    which I built in 2023 to showcase the Camreq mobile app.
+                </p>
+                <div class="replica-modal-controls">
+                    <label class="replica-modal-checkbox">
+                        <input type="checkbox" id="replicaDontShow">
+                        Don't show again
+                    </label>
+                    <div class="replica-modal-actions">
+                        <a href="https://camreq-cb00d.web.app/" target="_blank" rel="noopener" class="replica-button outline">View original</a>
+                        <button class="replica-button primary" id="replicaModalContinue">Continue</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

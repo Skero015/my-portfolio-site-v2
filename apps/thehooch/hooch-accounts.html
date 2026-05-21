@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Terms - The Hooch</title>
+    <link rel="stylesheet" href="hooch.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .terms-container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background-color: white;
+            border-radius: var(--radius-md);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .terms-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .terms-header h1 {
+            margin-bottom: 0.5rem;
+        }
+
+        .terms-section {
+            margin-bottom: 2rem;
+        }
+
+        .terms-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .terms-section h2:after {
+            width: 100px;
+        }
+
+        .terms-section p, .terms-section ul {
+            margin-bottom: 1rem;
+        }
+
+        .terms-section ul {
+            padding-left: 2rem;
+        }
+
+        .terms-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--dark);
+            transform: translateY(-5px);
+        }
+
+        .highlight {
+            background-color: rgba(231, 76, 60, 0.1);
+            padding: 1rem;
+            border-left: 3px solid var(--primary);
+            margin: 1.5rem 0;
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+        }
+
+        .deletion-form-container {
+            margin-top: 2rem;
+            padding: 2rem;
+            background-color: #f9f9f9;
+            border-radius: var(--radius-md);
+        }
+        
+        .deletion-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .deletion-btn {
+            background-color: var(--danger);
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            margin-top: var(--spacing-sm);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+        
+        .deletion-btn:hover {
+            background-color: var(--dark);
+        }
+        
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            position: relative;
+            cursor: pointer;
+            font-size: 0.95rem;
+            padding-left: 30px;
+        }
+        
+        .checkbox-container input {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+            height: 0;
+            width: 0;
+        }
+        
+        .checkmark {
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 20px;
+            width: 20px;
+            background-color: #eee;
+            border-radius: 3px;
+        }
+        
+        .checkbox-container:hover input ~ .checkmark {
+            background-color: #ccc;
+        }
+        
+        .checkbox-container input:checked ~ .checkmark {
+            background-color: var(--primary);
+        }
+        
+        .checkmark:after {
+            content: "";
+            position: absolute;
+            display: none;
+        }
+        
+        .checkbox-container input:checked ~ .checkmark:after {
+            display: block;
+        }
+        
+        .checkbox-container .checkmark:after {
+            left: 7px;
+            top: 3px;
+            width: 6px;
+            height: 11px;
+            border: solid white;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <img src="logo.png" alt="The Hooch Logo" class="logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="hooch.html">Home</a></li>
+                <li><a href="hooch.html#story">Our Story</a></li>
+                <li><a href="hooch.html#about">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="terms-container">
+        <div class="terms-header">
+            <h1>Account Terms</h1>
+            <p>Last Updated: 20 May 2025</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>Introduction</h2>
+            <p>Welcome to The Hooch! These Account Terms and Conditions ("Terms") govern your access to and use of The Hooch's accounts system, including any content, functionality, and services offered through our website and mobile application (collectively, the "Service").</p>
+            <p>By registering for an account or using our Service, you agree to be bound by these Terms. If you do not agree to these Terms, you must not create an account or use our Service.</p>
+        </div>
+
+        <div class="highlight">
+            <p><strong>Important:</strong> The Hooch provides alcoholic beverage delivery services. By creating an account, you confirm that you are 21 years of age or older and that the identification you provide is your own and is valid. Providing false information regarding your identity or age is a violation of these Terms and may violate applicable laws.</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>Account Registration</h2>
+            <p>To access certain features of the Service, you may be required to register for an account. When you register, you agree to provide accurate, current, and complete information about yourself.</p>
+            <p>You are responsible for:</p>
+            <ul>
+                <li>Maintaining the confidentiality of your account credentials</li>
+                <li>Restricting access to your account</li>
+                <li>All activities that occur under your account</li>
+            </ul>
+            <p>You must immediately notify The Hooch of any unauthorized use of your account or any other breach of security. The Hooch will not be liable for any loss or damage arising from your failure to protect your account information.</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>Age Verification</h2>
+            <p>The Hooch delivers alcoholic beverages, which can only be purchased and received by individuals who are 21 years of age or older. By creating an account, you confirm that you are at least 21 years old.</p>
+            <p>We use various methods to verify your age, which may include:</p>
+            <ul>
+                <li>Requiring you to upload a valid government-issued photo ID</li>
+                <li>Using third-party age verification services</li>
+                <li>Requiring ID verification at the time of delivery</li>
+            </ul>
+            <p>If you attempt to use our Service to purchase alcoholic beverages for someone under 21, we will terminate your account and may report you to appropriate authorities.</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>Account Deletion Requests</h2>
+            <p>You have the right to request deletion of your account and associated personal information. To initiate an account deletion request, please email us at <a href="mailto:hoochplk@gmail.com">hoochplk@gmail.com</a> with the subject line "Account Deletion Request" and include the following information:</p>
+            <ul>
+                <li>The email address associated with your account</li>
+                <li>Your full name as registered on the account</li>
+                <li>A statement confirming your request to delete your account</li>
+            </ul>
+            <p>Our team will process your request within 30 days and send a confirmation email once completed. Please note that:</p>
+            <ul>
+                <li>Some information may be retained as required by law or for legitimate business purposes</li>
+                <li>Once deleted, your account cannot be recovered</li>
+                <li>Any outstanding orders will still be fulfilled unless you specify otherwise</li>
+            </ul>
+            <div class="deletion-form-container">
+                <h3>Deletion Request Form</h3>
+                <form id="deletion-form" class="deletion-form">
+                    <div class="form-group">
+                        <label for="del-email">Email Address</label>
+                        <input type="email" id="del-email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="del-name">Full Name</label>
+                        <input type="text" id="del-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="del-reason">Reason for Deletion (Optional)</label>
+                        <select id="del-reason" name="reason">
+                            <option value="">Please select a reason</option>
+                            <option value="no-longer-using">No longer using the service</option>
+                            <option value="privacy-concerns">Privacy concerns</option>
+                            <option value="service-issues">Service issues</option>
+                            <option value="creating-new-account">Creating a new account</option>
+                            <option value="other">Other reason</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="del-comments">Additional Comments</label>
+                        <textarea id="del-comments" name="comments" rows="3"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" required>
+                            <span class="checkmark"></span>
+                            I understand that this action is permanent and cannot be undone
+                        </label>
+                    </div>
+                    <button type="submit" class="deletion-btn">Submit Deletion Request</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="terms-section">
+            <h2>Payment Information</h2>
+            <p>If you choose to purchase products through The Hooch, you agree to provide accurate and current payment information. By submitting payment information, you authorize The Hooch to charge the account for the products ordered plus any applicable taxes, delivery fees, and tips.</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>User Content</h2>
+            <p>Our Service may allow you to post, submit, or share content such as product reviews, comments, and feedback ("User Content"). You retain ownership of your User Content, but you grant The Hooch a non-exclusive, royalty-free, worldwide license to use, display, reproduce, and distribute your User Content in connection with our Service.</p>
+            <p>You are solely responsible for your User Content. By posting User Content, you represent and warrant that:</p>
+            <ul>
+                <li>You own or have the necessary rights to use and authorize The Hooch to use your User Content</li>
+                <li>The User Content does not infringe upon the intellectual property rights of any third party</li>
+                <li>The User Content does not violate any applicable law or regulation</li>
+                <li>The User Content is not defamatory, obscene, or otherwise offensive</li>
+            </ul>
+        </div>
+
+        <div class="terms-section">
+            <h2>Account Termination</h2>
+            <p>The Hooch reserves the right to suspend or terminate your account at any time for any reason, including but not limited to:</p>
+            <ul>
+                <li>Violation of these Terms</li>
+                <li>Engaging in fraudulent activity</li>
+                <li>Attempting to purchase alcoholic beverages for minors</li>
+                <li>Abusive behavior toward our staff or delivery personnel</li>
+                <li>Non-payment or payment disputes</li>
+            </ul>
+            <p>You may delete your account at any time by contacting customer support or using the account deletion request process outlined above. Upon account termination, some information may be retained as required by law or for legitimate business purposes.</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>Account Security</h2>
+            <p>The Hooch takes security seriously and employs reasonable measures to protect your account information. However, no system is completely secure, and we cannot guarantee the absolute security of your information.</p>
+            <p>You are responsible for maintaining the security of your account by:</p>
+            <ul>
+                <li>Using strong, unique passwords</li>
+                <li>Not sharing your account credentials with others</li>
+                <li>Logging out of your account when using shared devices</li>
+                <li>Enabling two-factor authentication when available</li>
+            </ul>
+        </div>
+
+        <div class="terms-section">
+            <h2>Changes to Terms</h2>
+            <p>The Hooch may update these Terms from time to time. We will notify you of any changes by posting the new Terms on this page and updating the "Last Updated" date. Continued use of the Service after the changes have been posted constitutes your acceptance of the revised Terms.</p>
+        </div>
+
+        <div class="terms-section">
+            <h2>Contact Us</h2>
+            <p>If you have any questions about these Terms, please contact us at:</p>
+            <p>
+                The Hooch, Inc.<br>
+                123 Beverage Blvd<br>
+                Spiritsville, CA 90210<br>
+                Email: accounts@thehooch.com<br>
+                Phone: (800) 555-HOOCH
+            </p>
+        </div>
+    </div>
+
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="logo.png" alt="The Hooch Logo" class="footer-logo-img">
+                <p>Premium beverage delivery service</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>The Hooch</h4>
+                    <ul>
+                        <li><a href="hooch.html#story">Our Story</a></li>
+                        <li><a href="hooch.html#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="hooch-privacy.html">Privacy Policy</a></li>
+                        <li><a href="hooch-accounts.html" class="active">Account Terms</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="social-section">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <div class="newsletter">
+                    <h4>Stay Updated</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2020 The Hooch. All rights reserved. Must be 18+ to use our services.</p>
+        </div>
+    </footer>
+
+    <script src="hooch.js"></script>
+    <script>
+        // Back to top button functionality
+        const backToTopButton = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Handle deletion form submission
+        const deletionForm = document.getElementById('deletion-form');
+        if (deletionForm) {
+            deletionForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // In a real application, this would send data to a server
+                // Here we'll just simulate a successful submission
+                const email = document.getElementById('del-email').value;
+                
+                // Create confirmation message
+                const confirmationMessage = document.createElement('div');
+                confirmationMessage.classList.add('confirmation-message');
+                confirmationMessage.innerHTML = `
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Deletion Request Received</h3>
+                    <p>We've sent an email to ${email} with further instructions. Your request will be processed within 30 days.</p>
+                `;
+                
+                // Replace form with confirmation
+                deletionForm.parentNode.replaceChild(confirmationMessage, deletionForm);
+                
+                // Add styles
+                const style = document.createElement('style');
+                style.textContent = `
+                    .confirmation-message {
+                        text-align: center;
+                        padding: 2rem;
+                    }
+                    
+                    .confirmation-message i {
+                        font-size: 4rem;
+                        color: var(--success);
+                        margin-bottom: 1rem;
+                    }
+                    
+                    .confirmation-message h3 {
+                        margin-bottom: 1rem;
+                    }
+                `;
+                document.head.appendChild(style);
+            });
+        }
+    </script>
+</body>
+</html>

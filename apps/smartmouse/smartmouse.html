@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartMouse - Control Your Computer From Anywhere</title>
+    <link rel="stylesheet" href="smartmouse.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>SmartMouse</h1>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#download">Download</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Control Your Computer From Your Phone</h1>
+                <p>Transform your smartphone into a wireless mouse and remote controller for your PC</p>
+                <div class="cta-buttons">
+                    <a href="#download" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="../../img/smartmouse.png" alt="SmartMouse App Demo">
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Choose SmartMouse?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Wireless Control</h3>
+                    <p>Control your PC wirelessly from anywhere in your room</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Low Latency</h3>
+                    <p>Responsive controls with minimal delay</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-lock"></i>
+                    <h3>Secure Connection</h3>
+                    <p>Local network connection ensures your data stays private</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-battery-full"></i>
+                    <h3>Battery Efficient</h3>
+                    <p>Optimized to consume minimal battery on your mobile device</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Install the Desktop App</h3>
+                    <p>Download and install the SmartMouse application on your Windows PC</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Get the Mobile App</h3>
+                    <p>Install the SmartMouse controller app from Google Play Store on your Android device</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Connect Devices</h3>
+                    <p>Connect both devices to the same WiFi network and follow the simple pairing process</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Start Controlling</h3>
+                    <p>Use your phone as a touchpad to control your computer's mouse</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="download" class="download">
+        <div class="container">
+            <h2>Download SmartMouse</h2>
+            <div class="download-options">
+                <div class="download-option">
+                    <i class="fab fa-windows"></i>
+                    <h3>Windows PC App</h3>
+                    <p>Version 1.0.0 • Windows 7/8/10/11</p>
+                    <div class="file-info">
+                        <span class="file-size" id="fileSize">~5MB</span>
+                        <span class="file-type">Executable</span>
+                    </div>
+                    <a href="mouse-websocket.exe" download="SmartMouse-Setup.exe" class="btn btn-download" id="downloadBtn">
+                        <i class="fas fa-download"></i> Download .exe
+                    </a>
+                    <p class="download-note">Safe & Secure • No bundled software</p>
+                </div>
+                <div class="download-option">
+                    <i class="fab fa-android"></i>
+                    <h3>Android Remote App</h3>
+                    <p>Version 1.0.0 • Android 5.0+</p>
+                    <div class="file-info">
+                        <span class="file-size" id="apkFileSize">~8MB</span>
+                        <span class="file-type">APK Package</span>
+                    </div>
+                    <div class="download-buttons">
+                        <a href="smartmouse.apk" download="SmartMouse-Remote.apk" class="btn btn-download btn-primary" id="downloadApkBtn">
+                            <i class="fas fa-download"></i> Download APK
+                        </a>
+                        <a href="https://play.google.com/apps/test/com.scissorware.smartmouse/2" class="btn btn-download btn-secondary" target="_blank">
+                            <i class="fab fa-google-play"></i> Internal Link
+                        </a>
+                    </div>
+                    <p class="download-note">Internal Testing • <a href="#" id="apkInstallGuide" class="install-guide-link">Installation Guide</a></p>
+                    <p class="sharing-note"><strong>Internal App Sharing:</strong> Visit the link above on an Android device to install this version directly through Google Play.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="test" class="test-app">
+        <div class="container">
+            <h2>Test the App</h2>
+            <p class="test-description">Try SmartMouse directly in your browser before downloading. Use your mouse to control the virtual screen below.</p>
+            <div class="iframe-container">
+                <iframe 
+                    src="https://smartmouse.vercel.app/" 
+                    title="SmartMouse Demo"
+                    frameborder="0"
+                    allowfullscreen>
+                    <p>Your browser does not support iframes. Please <a href="https://smartmouse.vercel.app/" target="_blank">visit the demo directly</a>.</p>
+                </iframe>
+            </div>
+            <p class="demo-note">This is a web-based demo. The actual app provides better performance and additional features.</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="copyright">
+                    <p>&copy; 2025 SmartMouse. All rights reserved.</p>
+                </div>
+                <div class="legal">
+                    <a href="smartmouse-policy.html" class="privacy-link">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="privacy-policy-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Privacy Policy</h2>
+            <div id="privacy-policy-text"></div>
+        </div>
+    </div>
+
+    <div id="apk-install-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeApkGuide">&times;</span>
+            <h2><i class="fab fa-android"></i> APK Installation Guide</h2>
+            <div class="install-guide">
+                <div class="guide-section">
+                    <h3><i class="fas fa-shield-alt"></i> Step 1: Enable Unknown Sources</h3>
+                    <p>Before installing the SmartMouse APK, you need to allow installation from unknown sources:</p>
+                    <ul>
+                        <li>Go to <strong>Settings</strong> → <strong>Security</strong> (or <strong>Privacy</strong>)</li>
+                        <li>Enable <strong>"Unknown Sources"</strong> or <strong>"Install Unknown Apps"</strong></li>
+                        <li>For Android 8+: Enable for your browser or file manager</li>
+                    </ul>
+                </div>
+                
+                <div class="guide-section">
+                    <h3><i class="fas fa-download"></i> Step 2: Download & Install</h3>
+                    <p>After enabling unknown sources:</p>
+                    <ul>
+                        <li>Download the SmartMouse APK file</li>
+                        <li>Open the downloaded file from your notifications or file manager</li>
+                        <li>Tap <strong>"Install"</strong> when prompted</li>
+                        <li>Wait for installation to complete</li>
+                    </ul>
+                </div>
+
+                <div class="guide-section">
+                    <h3><i class="fas fa-play"></i> Step 3: Launch the App</h3>
+                    <p>Once installed:</p>
+                    <ul>
+                        <li>Find "SmartMouse" in your app drawer</li>
+                        <li>Launch the app and follow the setup instructions</li>
+                        <li>Connect to the same WiFi as your PC</li>
+                    </ul>
+                </div>
+
+                <div class="security-notice">
+                    <i class="fas fa-info-circle"></i>
+                    <p><strong>Security Note:</strong> This APK is in internal testing. After installation, you can disable "Unknown Sources" for security.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="smartmouse.js"></script>
+</body>
+</html>
+

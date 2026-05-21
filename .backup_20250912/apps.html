@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects | Kamo Seima</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+<body class="apps-page">
+    <header class="header">
+        <div class="container">
+            <div class="logo">Kamo Seima</div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="../index.html#about">About</a></li>
+                    <li><a href="../index.html#projects">Projects</a></li>
+                    <li><a href="../index.html#skills">Skills</a></li>
+                    <li><a href="../index.html#experience">Experience</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="projects" style="padding-top: 120px;">
+        <div class="container">
+            <div class="section-header">
+                <h2>All Projects</h2>
+                <p>Explore more of my work</p>
+            </div>
+
+            <div class="project-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">UI/UX</button>
+            </div>
+
+            <div class="projects-grid apps-grid">
+                <!-- Reuse existing cards from index; show at least first 6 as example -->
+                <div class="project-card" data-category="mobile">
+                    <div class="project-img">
+                        <img src="../img/delivery.jpg" alt="The Hooch Delivery">
+                    </div>
+                    <div class="project-info">
+                        <h3>The Hooch Delivey.</h3>
+                        <p>An on-demand beverage delivery platform with payment services intergrated.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Node.js</span>
+                            <span>Firebase</span>
+                            <span>GCP</span>
+                            <span>REST</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="../apps/thehooch/hooch.html" class="btn btn-sm">View Project</a>
+                            <a href="#" class="btn btn-sm btn-outline case-study-btn" data-case="hooch">Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card camreq-card" data-category="web">
+                    <div class="project-img">
+                        <img src="../apps/camreq/assets/images/Camreq.png" alt="Camreq Logo">
+                    </div>
+                    <div class="project-info">
+                        <h3>Camreq</h3>
+                        <p>Photography services platform with a unified client for customers and photographers, an admin app, and secure user storage.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                            <span>Firestore</span>
+                            <span>Cloud Functions</span>
+                            <span>Cloud Storage</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="../apps/camreq/camreq.html" class="btn btn-sm">View Project</a>
+                            <a href="#" class="btn btn-sm btn-outline case-study-btn" data-case="camreq">Case Study</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="mobile">
+                    <div class="project-img">
+                        <img src="../img/smartmouse.png" alt="SmartMouse">
+                    </div>
+                    <div class="project-info">
+                        <h3>SmartMouse</h3>
+                        <p>A mobile remote controller for computers that uses Websockets to establish connection between devices.</p>
+                        <div class="project-tech">
+                            <span>Electron</span>
+                            <span>Websockets</span>
+                            <span>Node.js</span>
+                            <span>REST API</span>
+                            <span>Flutter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="../apps/smartmouse/smartmouse.html" class="btn btn-sm">View Project</a>
+                            <a href="https://github.com/Skero015/smartmouse" target="_blank" class="btn btn-sm btn-outline">Code <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="../img/nakong-logo.png" alt="Nakong IT Solutions">
+                    </div>
+                    <div class="project-info">
+                        <h3>Nakong IT Solutions</h3>
+                        <p>A bussiness web app for Nakong IT Solutions, with integrated shop and admin dashboard to handle orders.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>EmailJS</span>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://nakongsolutions.co.za" target="_blank" class="btn btn-sm">View Project</a>
+                            <a href="#" class="btn btn-sm btn-outline case-study-btn" data-case="nakong">Case Study</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study Modal (reuse index modal structure) -->
+            <div class="modal" id="caseStudyModal" aria-hidden="true">
+                <div class="modal-overlay" id="caseStudyOverlay"></div>
+                <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="caseStudyTitle">
+                    <button class="modal-close" id="caseStudyClose" aria-label="Close">&times;</button>
+                    <div class="modal-header">
+                        <h3 id="caseStudyTitle">Case Study</h3>
+                    </div>
+                    <div class="modal-body" id="caseStudyBody"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-analytics-compat.js"></script>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script type="module" src="../js/config.js"></script>
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>
+
+

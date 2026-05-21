@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hooch - Premium Beverage Delivery</title>
+    <link rel="stylesheet" href="hooch.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="app-iframe-page">
+        <!-- Professional Loading Animation -->
+        <div class="loading-container" id="loadingContainer">
+            <div class="loading-animation">
+                <!-- Brand Logo with Animation -->
+                <div class="brand-container">
+                    <div class="logo-animation">
+                        <div class="logo-circle">
+                            <svg viewBox="0 0 100 100" class="logo-svg">
+                                <circle cx="50" cy="50" r="45" class="logo-bg"/>
+                                <path d="M30 35 L35 25 L45 30 L70 25 L65 35 L55 40 L70 45 L75 55 L65 60 L35 65 L25 55 L30 45 Z" class="logo-shape"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <h1>THE HOOCH</h1>
+                            <span class="tagline">Premium Delivery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Progress Indicator -->
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                        <div class="progress-glow"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span class="loading-status">Initializing Experience</span>
+                        <span class="loading-percentage">0%</span>
+                    </div>
+                </div>
+
+                <!-- Floating Elements -->
+                <div class="floating-elements">
+                    <div class="particle particle-1"></div>
+                    <div class="particle particle-2"></div>
+                    <div class="particle particle-3"></div>
+                    <div class="particle particle-4"></div>
+                    <div class="particle particle-5"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Iframe Container -->
+        <div class="app-iframe-container" id="iframeContainer">
+            <iframe id="hoochIframe" title="The Hooch Web Preview"></iframe>
+        </div>
+    </main>
+
+    <!-- BEGIN: Original content hidden to only show iframe
+    <header>
+        <nav>
+            <div class="logo-container">
+                <img src="logo.png" alt="The Hooch Logo" class="logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#story">The Story</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Fast. Reliable.<br>Premium.</h1>
+            <p>The story of a beverage delivery app that changed the game.</p>
+            <div class="hero-buttons">
+                <a href="#story" class="explore-btn">Discover The Story</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="delivery.png" alt="The Hooch Delivery" class="delivery-img">
+        </div>
+    </section>
+
+    <section id="story" class="story-section">
+        <div class="story-container">
+            <h2>The Story</h2>
+            <div class="story-content">
+                <div class="story-image">
+                    <img src="logo.png" alt="The Hooch Logo" class="story-img">
+                </div>
+                <div class="story-text">
+                    <h3>From Dream to Reality</h3>
+                    <p>The Hooch began with a simple idea: make premium beverages accessible to everyone with just a few taps. The founders created a solution that redefined how people enjoyed their favorite drinks.</p>
+                    <p>Starting with just three delivery drivers in 2018, it grew into one of the region's leading beverage delivery services, known for reliability and an exceptional selection.</p>
+                    <p>The bold branding and iconic delivery vehicles became symbols of convenience and quality nationwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section">
+        <h2>The Values</h2>
+        <div class="values-container">
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-award"></i></div>
+                <h3>Quality First</h3>
+                <p>They partnered with top producers to deliver exceptional beverages.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Responsible Service</h3>
+                <p>They were committed to age verification and promoting responsible consumption.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-bolt"></i></div>
+                <h3>Innovation</h3>
+                <p>They continuously evolved their technology for a seamless delivery experience.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon"><i class="fas fa-heart"></i></div>
+                <h3>Community Focus</h3>
+                <p>They supported local producers and gave back to the communities they served.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-features">
+        <div class="feature">
+            <div class="feature-icon"><i class="fas fa-truck"></i></div>
+            <h3>Fast Delivery</h3>
+            <p>Under 30 minutes to your door</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>ID Verified</h3>
+            <p>Safe & compliant delivery</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon"><i class="fas fa-glass-cheers"></i></div>
+            <h3>Vast Selection</h3>
+            <p>Over 500 premium options</p>
+        </div>
+        <div class="feature">
+            <div class="feature-icon"><i class="fas fa-thumbs-up"></i></div>
+            <h3>Satisfaction</h3>
+            <p>100% quality guarantee</p>
+        </div>
+    </section>
+
+    <section class="download-app">
+        <div class="download-content">
+            <h2>Try The Hooch App</h2>
+            <p>The Hooch operated from 2020 to 2021. Store downloads are no longer available. You can test the app here or download the Android APK below.</p>
+            <div class="app-buttons">
+                <a href="#" class="app-btn apple" style="pointer-events: none; opacity: 0.6;"><i class="fab fa-apple"></i> App Store</a>
+                <a href="#" class="app-btn google" style="pointer-events: none; opacity: 0.6;"><i class="fab fa-google-play"></i> Google Play</a>
+                <a href="the-hooch-universal-v1.apk" download class="app-btn" style="background-color: white; color: var(--primary);"><i class="fas fa-download"></i> Download APK</a>
+            </div>
+        </div>
+        <div class="app-preview">
+            <div class="app-iframe-container">
+                <iframe src="https://the-hooch.vercel.app/" title="The Hooch Web Preview"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <h2>About The Hooch</h2>
+            <div class="about-content">
+                <p>The Hooch was a movement that transformed how people discovered and enjoyed premium beverages. It blended convenience with responsibility and exceptional service with community values.</p>
+                <p>Based in Spiritsville, the team of beverage enthusiasts and tech innovators built one of the most reliable delivery experiences in the industry.</p>
+                <p>They delivered experiences, one doorstep at a time.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="logo.png" alt="The Hooch Logo" class="footer-logo-img">
+                <p>Premium beverage delivery service</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>The Hooch</h4>
+                    <ul>
+                        <li><a href="#story">The Story</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="hooch-privacy.html">Privacy Policy</a></li>
+                        <li><a href="hooch-accounts.html">Account Terms</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="social-section">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <div class="newsletter">
+                    <h4>Stay Updated</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2020 The Hooch. All rights reserved. Must be 18+ to use our services.</p>
+        </div>
+    </footer>
+
+    <script src="hooch.js"></script>
+    END: Original content hidden -->
+    
+    <!-- Loading and iframe management script -->
+    <script src="hooch.js"></script>
+</body>
+</html>
