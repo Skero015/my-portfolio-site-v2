@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "my-portfolio-1fe22",
     "public": "/",
     "ignore": [
       "firebase.json",
