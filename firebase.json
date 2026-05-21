@@ -5,7 +5,12 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
+      "**/node_modules/**",
+      "**/*.exe",
+      "**/*.apk",
+      "img/background.mp4",
+      ".backup_20250912/**",
+      "requirements.txt"
     ],
     "headers": [
       {
